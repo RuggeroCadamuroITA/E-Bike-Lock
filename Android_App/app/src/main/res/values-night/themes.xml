@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.ELOCK" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+
+        <!-- Colore primario (Ciano) -->
+        <item name="colorPrimary">@color/neon_cyan</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Sfondo sempre scuro -->
+        <item name="android:colorBackground">@color/bg_dark</item>
+
+        <!-- Status Bar Scura (quella in alto con l'orario) -->
+        <item name="android:statusBarColor">@color/bg_dark</item>
+
+        <!-- Icone Bianche (Batteria, WiFi, Orario) -->
+        <!-- FALSE = Icone chiare su sfondo scuro -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.ELOCK" parent="Base.Theme.ELOCK" />
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- I tuoi colori -->
+    <color name="neon_cyan">#00f7ff</color>
+    <color name="neon_cyan_dim">#5500f7ff</color>
+    <color name="bg_dark">#0f2027</color>
+    <color name="bg_darker">#0b0f14</color>
+    <color name="neon_red">#ff3b3b</color>
+    <color name="neon_green">#00ff9d</color>
+    <color name="glass_bg">#80000000</color>
+</resources>

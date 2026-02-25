@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient">
+
+    <!-- CONTENUTO PRINCIPALE SCORREVOLE -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:gravity="center_horizontal">
+
+            <!-- SPAZIO VUOTO PER IL TASTO IMPOSTAZIONI -->
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="50dp"/>
+
+            <!-- TITOLO CON GLOW AUMENTATO -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E-BIKE SECURITY SYSTEM"
+                android:textColor="@color/neon_cyan"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:fontFamily="@font/orbitron"
+                android:gravity="center"
+                android:layout_marginBottom="40dp"
+                android:shadowColor="@color/neon_cyan"
+                android:shadowRadius="30"/>
+
+            <!-- PULSANTE CONNESSIONE CON GLOW CIANO -->
+            <Button
+                android:id="@+id/btnConnect"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CONNETTI E-BIKE"
+                android:backgroundTint="@color/neon_cyan_dim"
+                android:textColor="@color/white"
+                android:fontFamily="@font/orbitron"
+                app:cornerRadius="4dp"
+                android:letterSpacing="0.1"
+                android:paddingHorizontal="30dp"
+                android:paddingVertical="12dp"
+                android:layout_marginBottom="10dp"
+                android:elevation="15dp"
+                android:outlineAmbientShadowColor="@color/neon_cyan"
+                android:outlineSpotShadowColor="@color/neon_cyan"
+                tools:targetApi="p" />
+
+            <TextView
+                android:id="@+id/tvConnectionStatus"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DISCONNESSO"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:fontFamily="@font/orbitron"
+                android:layout_marginBottom="30dp"/>
+
+            <!-- CARD BATTERY -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="25dp"
+                android:layout_marginBottom="25dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🔋 BATTERY LOCK"
+                    android:textColor="@color/neon_cyan"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/orbitron"
+                    android:gravity="center"
+                    android:shadowColor="@color/neon_cyan"
+                    android:shadowRadius="10"/>
+
+                <TextView
+                    android:id="@+id/tvBatState"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Stato: ---"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/orbitron"
+                    android:gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="20dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <!-- TASTO BLOCCA (ROSSO, SQUADRATO, GLOW ROSSO) -->
+                    <Button
+                        android:id="@+id/btnBatLock"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="BLOCCA"
+                        android:backgroundTint="@color/neon_red"
+                        android:textColor="@color/white"
+                        android:fontFamily="@font/orbitron"
+                        android:textSize="16sp"
+                        app:cornerRadius="4dp"
+                        android:layout_marginEnd="10dp"
+                        android:shadowColor="@color/white"
+                        android:shadowRadius="5"
+                        android:elevation="20dp"
+                        android:outlineAmbientShadowColor="@color/neon_red"
+                        android:outlineSpotShadowColor="@color/neon_red"
+                        tools:targetApi="p" />
+
+                    <!-- TASTO SBLOCCA (VERDE, SQUADRATO, TESTO NERO, GLOW VERDE) -->
+                    <Button
+                        android:id="@+id/btnBatUnlock"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="SBLOCCA"
+                        android:backgroundTint="@color/neon_green"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/orbitron"
+                        android:textSize="16sp"
+                        app:cornerRadius="4dp"
+                        android:layout_marginStart="10dp"
+                        android:shadowColor="@color/white"
+                        android:shadowRadius="2"
+                        android:elevation="20dp"
+                        android:outlineAmbientShadowColor="@color/neon_green"
+                        android:outlineSpotShadowColor="@color/neon_green"
+                        tools:targetApi="p" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- CARD WHEEL -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/card_bg"
+                android:orientation="vertical"
+                android:padding="25dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🛞 REAR WHEEL LOCK"
+                    android:textColor="@color/neon_cyan"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:fontFamily="@font/orbitron"
+                    android:gravity="center"
+                    android:shadowColor="@color/neon_cyan"
+                    android:shadowRadius="10"/>
+
+                <TextView
+                    android:id="@+id/tvWheelState"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Stato: ---"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:fontFamily="@font/orbitron"
+                    android:gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginBottom="20dp"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+
+                    <!-- TASTO BLOCCA -->
+                    <Button
+                        android:id="@+id/btnWheelLock"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="BLOCCA"
+                        android:backgroundTint="@color/neon_red"
+                        android:textColor="@color/white"
+                        android:fontFamily="@font/orbitron"
+                        android:textSize="16sp"
+                        app:cornerRadius="4dp"
+                        android:layout_marginEnd="10dp"
+                        android:shadowColor="@color/white"
+                        android:shadowRadius="5"
+                        android:elevation="20dp"
+                        android:outlineAmbientShadowColor="@color/neon_red"
+                        android:outlineSpotShadowColor="@color/neon_red"
+                        tools:targetApi="p" />
+
+                    <!-- TASTO SBLOCCA -->
+                    <Button
+                        android:id="@+id/btnWheelUnlock"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="SBLOCCA"
+                        android:backgroundTint="@color/neon_green"
+                        android:textColor="@color/black"
+                        android:fontFamily="@font/orbitron"
+                        android:textSize="16sp"
+                        app:cornerRadius="4dp"
+                        android:layout_marginStart="10dp"
+                        android:shadowColor="@color/white"
+                        android:shadowRadius="2"
+                        android:elevation="20dp"
+                        android:outlineAmbientShadowColor="@color/neon_green"
+                        android:outlineSpotShadowColor="@color/neon_green"
+                        tools:targetApi="p" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ESP32 E-BIKE Smart Control"
+                android:textColor="#66FFFFFF"
+                android:layout_marginTop="40dp"
+                android:textSize="10sp"
+                android:fontFamily="@font/orbitron"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- TASTO IMPOSTAZIONI GALLEGGIANTE -->
+    <ImageButton
+        android:id="@+id/btnSettings"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_settings"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:scaleType="fitCenter"
+        android:padding="8dp"
+        app:tint="@color/neon_cyan" />
+
+</FrameLayout>
